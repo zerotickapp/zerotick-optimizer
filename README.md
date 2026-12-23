@@ -4,16 +4,16 @@
 
 ## ZeroTick Optimizer
 
-Safe, fully reversible Windows 10 / 11 gaming and low-latency optimizer.
+Windows 10 / 11 gaming and low-latency optimizer that backs up settings before changing them.
 
 [Website](https://zerotick.app) · [Project page](https://github.com/zerotickapp/zerotick) · [Changelog](https://github.com/zerotickapp/zerotick/blob/main/CHANGELOG.md) · [Discussions](https://github.com/zerotickapp/zerotick/discussions) · support@zerotick.app
 
 </div>
 
-- **Atomic Rollback:** every change is backed up first and can be undone, free in every mode.
+- **Atomic Rollback:** setting changes are backed up first and can be undone, free in every mode. The few actions that cannot be undone are [listed in the FAQ](https://github.com/zerotickapp/zerotick/blob/main/docs/FAQ.md#can-i-undo-everything).
 - **79 reviewable settings:** each one has a tooltip, nothing changes until you press apply.
 - **ZeroMem:** standby-RAM cleaner with a 0.50 ms timer service.
 - **Smart Game Mode:** foreground priority and anti-cheat aware handling.
 - **Game Benchmark:** Before and After FPS and frame-time comparison with Intel PresentMon.
 
-Current release: **7.0.9**. Download only from [zerotick.app](https://zerotick.app) and verify the SHA-256 listed in the [project README](https://github.com/zerotickapp/zerotick#verify-your-download).
+Current release: **7.3.2**. Download only from [zerotick.app](https://zerotick.app) and verify the SHA-256 listed in the [project README](https://github.com/zerotickapp/zerotick#verify-your-download).
