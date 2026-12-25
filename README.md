@@ -10,7 +10,7 @@ Windows 10 / 11 gaming and low-latency optimizer that backs up settings before c
 
 </div>
 
-- **Atomic Rollback:** setting changes are backed up first and can be undone, free in every mode. The few actions that cannot be undone are [listed in the FAQ](https://github.com/zerotickapp/zerotick/blob/main/docs/FAQ.md#can-i-undo-everything).
+- **Atomic Rollback:** setting changes are backed up first and can be undone, free in every mode. The FAQ explains [what rollback covers](https://github.com/zerotickapp/zerotick/blob/main/docs/FAQ.md#can-i-undo-everything).
 - **79 reviewable settings:** each one has a tooltip, nothing changes until you press apply.
 - **ZeroMem:** standby-RAM cleaner with a 0.50 ms timer service.
 - **Smart Game Mode:** foreground priority and anti-cheat aware handling.
