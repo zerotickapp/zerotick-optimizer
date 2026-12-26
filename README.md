@@ -16,4 +16,4 @@ Windows 10 / 11 gaming and low-latency optimizer that backs up settings before c
 - **Smart Game Mode:** foreground priority and anti-cheat aware handling.
 - **Game Benchmark:** Before and After FPS and frame-time comparison with Intel PresentMon.
 
-Current release: **7.3.5**. Download only from [zerotick.app](https://zerotick.app) and verify the SHA-256 listed in the [project README](https://github.com/zerotickapp/zerotick#verify-your-download).
+Current release: **7.4.0**. Download only from [zerotick.app](https://zerotick.app) and verify the SHA-256 listed in the [project README](https://github.com/zerotickapp/zerotick#verify-your-download).
